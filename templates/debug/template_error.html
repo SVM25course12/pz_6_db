@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ошибка в шаблоне</title>
+</head>
+<body>
+    <h1>Демонстрация ошибки в шаблоне</h1>
+    
+    {# Намеренная ошибка: переменная не существует #}
+    <p>{{ nonexistent_variable }}</p>
+    
+    {# Еще одна ошибка: фильтр с неправильными параметрами #}
+    <p>{{ "test"|nonexistent_filter:"param" }}</p>
+    
+    {# Ошибка в теге #}
+    {% nonexistent_tag %}
+    
+</body>
+</html>
